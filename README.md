@@ -102,7 +102,22 @@ A platform for personal trainers, gyms and nutrition coaches. Owners, trainers a
 
 [Repository](https://github.com/varun642002/ignyt-coach)
 
-### 2. Ai-Data-Analytics-workspace
+### 2. Nova — a desktop browser
+![Status: Active](https://img.shields.io/badge/status-active-2ea043?style=flat-square)
+
+<img src="https://raw.githubusercontent.com/varun642002/nova-browser/master/design-shots/01-tabs-dark.png" width="100%" alt="Nova browser: vertical tab strip with tab groups, address bar with blocked-request count, and the favourites bar" />
+
+A Chromium desktop browser with **no runtime dependencies**. The EasyList filter engine, a BitTorrent client, a QR encoder, a CBOR codec and software passkey authenticator, and a PDF parser and annotation writer are all written from scratch in the repository — the only entry in `package.json` is Electron, as a dev dependency.
+
+Built across eight waves against Microsoft Edge's published feature list: vertical tabs and workspaces, filter-engine ad blocking, DNS-over-HTTPS, HTTPS-only mode, per-site permissions, reading view with read aloud, separate profiles, passkeys, and PDF annotation that appends real annotation objects without touching the original bytes.
+
+**Why it matters:** around 1,000 tests, and the ones that count verify against something other than the code that produced them — the CBOR encoder against RFC 8949's own vectors, the QR encoder by decoding its matrix as a scanner would, passkey assertions by verifying the signature as a relying party would, and the PDF writer by opening its output in PDFium. `FEATURES.md` audits all 21 Edge categories and says plainly what cannot be built on Electron, and why.
+
+<img src="https://skillicons.dev/icons?i=electron,js,nodejs" alt="Electron, JavaScript, Node.js" />
+
+[Repository](https://github.com/varun642002/nova-browser) · [Feature audit](https://github.com/varun642002/nova-browser/blob/master/FEATURES.md)
+
+### 3. Ai-Data-Analytics-workspace
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-2F81F7?style=flat-square)
 
 An analytics workspace covering data profiling, cleaning, exploratory analysis, SQL querying, visualization and dashboards, with AI assisting the interpretation layer.
@@ -113,7 +128,7 @@ An analytics workspace covering data profiling, cleaning, exploratory analysis, 
 
 [Repository](https://github.com/varun642002/Ai-Data-Analytics-workspace)
 
-### 3. IGNYT — fitness and nutrition app
+### 4. IGNYT — fitness and nutrition app
 ![Status: In development](https://img.shields.io/badge/status-in%20development-d29922?style=flat-square)
 
 <a href="https://ignytfit.in"><img src="https://ignytfit.in/opengraph-image?f0472d49088eb765" width="100%" alt="IGNYT: workouts, nutrition, fasting, hydration and Health Connect in one app" /></a>
@@ -126,7 +141,7 @@ The client-facing side of IGNYT: a Next.js web app and a native iOS build (Swift
 
 [Website](https://ignytfit.in) · [Web repository](https://github.com/varun642002/IGNYTfit.in) · [iOS repository](https://github.com/varun642002/Ignyt-ios)
 
-### 4. Olist E-Commerce Sales Analysis
+### 5. Olist E-Commerce Sales Analysis
 ![Status: Completed](https://img.shields.io/badge/status-completed-6e7781?style=flat-square)
 
 <img src="https://github.com/user-attachments/assets/b4fec4af-a522-416d-a67a-bbe307efcd38" width="100%" alt="Olist executive dashboard in Power BI showing revenue, orders, customers and top categories" />
@@ -142,7 +157,7 @@ Executive, Sales and Customer Insights dashboards built on the Olist Brazilian e
 
 [Repository](https://github.com/varun642002/Olist-Ecommerce-Sales-Analysis-powerbi)
 
-### 5. HR Workforce Analytics Dashboard
+### 6. HR Workforce Analytics Dashboard
 ![Status: Completed](https://img.shields.io/badge/status-completed-6e7781?style=flat-square)
 
 <img src="https://github.com/user-attachments/assets/c9671982-862f-4d71-abce-755658110752" width="100%" alt="HR workforce executive dashboard in Power BI showing headcount, attrition rate and satisfaction KPIs" />
