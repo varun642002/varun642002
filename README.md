@@ -17,7 +17,7 @@ I started in mechanical engineering, working on the brake system of a Formula St
 | | |
 |---|---|
 | **Focus** | Business intelligence, data analytics, full-stack product development |
-| **Currently building** | IGNYT Coach (trainer management platform), the IGNYT iOS app, and open-source developer tooling |
+| **Currently building** | The IGNYT iOS app and open-source developer tooling |
 | **Core stack** | Python, TypeScript, SQL, FastAPI, Next.js, PostgreSQL, Power BI |
 | **Learning** | Azure data engineering |
 
@@ -91,33 +91,7 @@ And one that is not a developer tool at all:
 
 ## Featured Projects
 
-### 1. IGNYT Coach
-![Status: Active](https://img.shields.io/badge/status-active-2ea043?style=flat-square)
-
-A platform for personal trainers, gyms and nutrition coaches. Owners, trainers and assistants manage clients, build training programmes and meal plans, run check-ins, message clients and bill them. Assigned work syncs directly into the client-facing IGNYT app.
-
-**Why it matters:** independent trainers and small gyms typically run their business across spreadsheets, group chats and separate payment tools. This consolidates programming, billing and communication into one system with role-based access.
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,nextjs,ts,docker" alt="Python, FastAPI, PostgreSQL, Next.js, TypeScript, Docker" />
-
-[Repository](https://github.com/varun642002/ignyt-coach)
-
-### 2. Nova — a desktop browser
-![Status: Active](https://img.shields.io/badge/status-active-2ea043?style=flat-square)
-
-<img src="https://raw.githubusercontent.com/varun642002/nova-browser/master/design-shots/01-tabs-dark.png" width="100%" alt="Nova browser: vertical tab strip with tab groups, address bar with blocked-request count, and the favourites bar" />
-
-A Chromium desktop browser with **no runtime dependencies**. The EasyList filter engine, a BitTorrent client, a QR encoder, a CBOR codec and software passkey authenticator, and a PDF parser and annotation writer are all written from scratch in the repository — the only entry in `package.json` is Electron, as a dev dependency.
-
-Built across eight waves against Microsoft Edge's published feature list: vertical tabs and workspaces, filter-engine ad blocking, DNS-over-HTTPS, HTTPS-only mode, per-site permissions, reading view with read aloud, separate profiles, passkeys, and PDF annotation that appends real annotation objects without touching the original bytes.
-
-**Why it matters:** around 1,000 tests, and the ones that count verify against something other than the code that produced them — the CBOR encoder against RFC 8949's own vectors, the QR encoder by decoding its matrix as a scanner would, passkey assertions by verifying the signature as a relying party would, and the PDF writer by opening its output in PDFium. `FEATURES.md` audits all 21 Edge categories and says plainly what cannot be built on Electron, and why.
-
-<img src="https://skillicons.dev/icons?i=electron,js,nodejs" alt="Electron, JavaScript, Node.js" />
-
-[Repository](https://github.com/varun642002/nova-browser) · [Feature audit](https://github.com/varun642002/nova-browser/blob/master/FEATURES.md)
-
-### 3. Ai-Data-Analytics-workspace
+### 1. Ai-Data-Analytics-workspace
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-2F81F7?style=flat-square)
 
 An analytics workspace covering data profiling, cleaning, exploratory analysis, SQL querying, visualization and dashboards, with AI assisting the interpretation layer.
@@ -128,12 +102,12 @@ An analytics workspace covering data profiling, cleaning, exploratory analysis, 
 
 [Repository](https://github.com/varun642002/Ai-Data-Analytics-workspace)
 
-### 4. IGNYT — fitness and nutrition app
+### 2. IGNYT — fitness and nutrition app
 ![Status: In development](https://img.shields.io/badge/status-in%20development-d29922?style=flat-square)
 
 <a href="https://ignytfit.in"><img src="https://ignytfit.in/opengraph-image?f0472d49088eb765" width="100%" alt="IGNYT: workouts, nutrition, fasting, hydration and Health Connect in one app" /></a>
 
-The client-facing side of IGNYT: a Next.js web app and a native iOS build (Swift, HealthKit integration, Codemagic CI) that receives programmes assigned by a coach in IGNYT Coach.
+The client-facing side of IGNYT: a Next.js web app and a native iOS build (Swift, HealthKit integration, Codemagic CI).
 
 **Why it matters:** a trainer's plan only works if the client can follow it from their phone, with health data feeding back into the loop.
 
@@ -141,7 +115,7 @@ The client-facing side of IGNYT: a Next.js web app and a native iOS build (Swift
 
 [Website](https://ignytfit.in) · [Web repository](https://github.com/varun642002/IGNYTfit.in) · [iOS repository](https://github.com/varun642002/Ignyt-ios)
 
-### 5. Olist E-Commerce Sales Analysis
+### 3. Olist E-Commerce Sales Analysis
 ![Status: Completed](https://img.shields.io/badge/status-completed-6e7781?style=flat-square)
 
 <img src="https://github.com/user-attachments/assets/b4fec4af-a522-416d-a67a-bbe307efcd38" width="100%" alt="Olist executive dashboard in Power BI showing revenue, orders, customers and top categories" />
@@ -157,7 +131,7 @@ Executive, Sales and Customer Insights dashboards built on the Olist Brazilian e
 
 [Repository](https://github.com/varun642002/Olist-Ecommerce-Sales-Analysis-powerbi)
 
-### 6. HR Workforce Analytics Dashboard
+### 4. HR Workforce Analytics Dashboard
 ![Status: Completed](https://img.shields.io/badge/status-completed-6e7781?style=flat-square)
 
 <img src="https://github.com/user-attachments/assets/c9671982-862f-4d71-abce-755658110752" width="100%" alt="HR workforce executive dashboard in Power BI showing headcount, attrition rate and satisfaction KPIs" />
@@ -192,9 +166,9 @@ A Power BI dashboard analyzing employee demographics, workforce distribution, at
 
 ## How I Work
 
-- **Start from the user's problem.** IGNYT Coach exists because trainers run their business across several disconnected tools; the goal was to fix that, not to practice a framework.
+- **Start from the user's problem.** The goal is to fix something people actually struggle with, not to practice a framework.
 - **Measure before optimizing.** Coming from BI, I look at the data before deciding on a fix.
-- **Keep systems loosely coupled.** IGNYT Coach and the IGNYT app are separate repositories connected by a single HTTP contract, so each can change independently.
+- **Keep systems loosely coupled.** Separate parts talk through one clear contract, so each can change independently.
 - **Ship the whole path.** A dashboard, backend, mobile client and the CI that deploys it — a project is finished when the last step works.
 - **Automate the repetitive part.** tinymem and lean-workflow both came out of the same frustration: doing the same explaining, checking and reviewing by hand on every project.
 
@@ -204,7 +178,7 @@ A Power BI dashboard analyzing employee demographics, workforce distribution, at
 
 ```mermaid
 flowchart LR
-    A["Data and BI<br/>Power BI, SQL, DAX<br/>Jul 2026"] --> B["Full-stack product<br/>IGNYT Coach<br/>Jul - Aug 2026"]
+    A["Data and BI<br/>Power BI, SQL, DAX<br/>Jul 2026"] --> B["Full-stack products<br/>Jul - Aug 2026"]
     B --> C["Mobile and portfolio<br/>Swift, HealthKit<br/>Aug - Sep 2026"]
     C --> D["Developer tooling<br/>12 Claude Code tools<br/>Nov 2026"]
     D -.-> E["Next<br/>Scale IGNYT, deepen backend"]
