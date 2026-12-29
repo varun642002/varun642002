@@ -4,7 +4,7 @@
 
 **Data analyst and full-stack developer.** I build analytics that people act on and the software systems behind them — SQL models, Power BI dashboards, production web and mobile apps — and I publish the developer tooling that falls out of the work: **12 open-source Claude Code plugins and hooks**, all MIT and zero-dependency.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1e3a8a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://varun642002.github.io/varun-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e3a8a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://varun642002.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun64200/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varun642002)
 
@@ -216,7 +216,7 @@ flowchart LR
 I am open to data analyst, business intelligence and full-stack engineering opportunities.
 
 - **LinkedIn:** [linkedin.com/in/varun64200](https://www.linkedin.com/in/varun64200/)
-- **Portfolio:** [varun642002.github.io/varun-portfolio](https://varun642002.github.io/varun-portfolio/)
+- **Portfolio:** [varun642002.github.io/portfolio](https://varun642002.github.io/portfolio/)
 - **GitHub:** [github.com/varun642002](https://github.com/varun642002)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1e3a8a,100:0f2027&height=80&section=footer" width="100%" alt="" />
